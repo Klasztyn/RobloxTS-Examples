@@ -1,4 +1,4 @@
-function prefixedPrint(str: string) {
+function prefixedPrint(str: string): (message: string) => void {
 	const prefix = str;
 
 	return (message: string) => {
@@ -6,4 +6,4 @@ function prefixedPrint(str: string) {
 	};
 }
 
-export default prefixedPrint;
+export { prefixedPrint };

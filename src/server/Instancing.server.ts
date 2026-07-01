@@ -1,12 +1,13 @@
 import { Players } from "@rbxts/services";
-import prefixedPrint from "shared/Logging";
-const instancingLog = prefixedPrint("[Instancing]");
+import { prefixedPrint } from "shared/TestingUtilities";
+
+const log = prefixedPrint("[Instancing]");
 
 function setupCharacter(character: Model) {
 	const humanoid = character.WaitForChild("Humanoid") as Humanoid;
 
 	humanoid.Died.Connect(() => {
-		instancingLog("Player died");
+		log("Player died");
 	});
 }
 
